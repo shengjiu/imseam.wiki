@@ -1,5 +1,5 @@
-###cd utils
-### run install_server.sh
+* cd utils
+* run install_server.sh
    in Scientific Linux, there're some errors, since update-rc.d doesn't exist. This command is used to add the service to the proper level. 
    The fix is to modify the /etc/init.d/redis_6379, format the text properly, like 
 
