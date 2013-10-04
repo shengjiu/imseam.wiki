@@ -11,7 +11,7 @@ REDISPORT=6379
 
 
 3. If update-rc.d doesn't exist, then will use chkconfig to add a service
-   add #chkconfig: 345 99 10 to /etc/init.d/redis_6379
+   add '#chkconfig: 345 99 10 to /etc/init.d/redis_6379'
    run chkconfig --add redis_6379
    run chkconfig redis_6379 on
    restart the server, the service should run automatically
