@@ -13,10 +13,6 @@ and add following line with appropriate values.
 
 possible solution:
 vi /etc/security/limits.d/90-nproc.conf
-# Default limit for number of user's processes to prevent
-# accidental fork bombs.
-# See rhbz #432903 for reasoning.
-
 *          soft    nproc     1024
 root       soft    nproc     unlimited
 
